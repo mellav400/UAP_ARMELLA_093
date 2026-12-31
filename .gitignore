@@ -1,0 +1,7 @@
+data/
+COVID-19_Radiography_Dataset/
+.venv/
+__pycache__/
+.pdm-python
+*.zip
+.DS_Store

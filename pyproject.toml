@@ -1,0 +1,14 @@
+[project]
+name = "uas-covid-xray"
+version = "0.1.0"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+  "tensorflow==2.16.2", "streamlit>=1.40", "numpy", "pandas",
+  "matplotlib", "scikit-learn", "joblib", "pillow", "keras==3.10.0",
+]
+
+[tool.pdm]
+distribution = false
+
+[dependency-groups]
+dev = ["ipykernel"]
